@@ -1,0 +1,17 @@
+{
+  "items": [
+    {
+      "productId": "SKU-RED-WINE",
+      "name": "Vino Tinto",
+      "unitPrice": 50.00,
+      "quantity": 2
+    },
+    {
+      "productId": "BREAD",
+      "name": "Pan integral",
+      "unitPrice": 20.00,
+      "quantity": 1
+    }
+  ],
+  "paymentMethod": "DEBIT"
+}
