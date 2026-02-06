@@ -40,6 +40,22 @@ Ejemplo de respuesta:
 }
 ```
 
+## Postman
+En la carpeta Postman se incluye colección Postman y un environment para probar el endpoint `POST /api/checkout` rápidamente.
+
+Archivos añadidos:
+- `postman/checkout.postman_collection.json` — colección Postman (formato v2.1) con una petición que usa el JSON de `cart-example.json`.
+- `postman/checkout.postman_environment.json` — environment con la variable `baseUrl` apuntando a `http://localhost:8080`.
+
+Instrucciones rápidas:
+1. Abre Postman.
+2. Importa la colección: File > Import > seleccionar `postman/checkout.postman_collection.json`.
+3. Importa el environment (opcional): File > Import > seleccionar `postman/checkout.postman_environment.json`.
+4. Selecciona el environment "Local" (si lo importaste) y ejecuta la petición "Checkout - POST /api/checkout".
+
+Notas:
+- Si no usas Postman, el mismo request está disponible en `cart-example.json` y puedes usar el comando `curl` arriba.
+
 ## Lógica de negocio
 - **Promociones configuradas** (ver `PromotionConfig`):
   - 10% para el SKU `SKU-RED-WINE`.

@@ -1,0 +1,39 @@
+{
+  "info": {
+    "name": "Checkout API",
+    "_postman_id": "b8f3f6b2-0000-4a6b-9d3a-000000000000",
+    "description": "Colección mínima para probar el endpoint /api/checkout",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Checkout - POST /api/checkout",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"items\": [\n    {\n      \"productId\": \"SKU-RED-WINE\",\n      \"name\": \"Vino Tinto\",\n      \"unitPrice\": 50.0,\n      \"quantity\": 2\n    },\n    {\n      \"productId\": \"BREAD\",\n      \"name\": \"Pan integral\",\n      \"unitPrice\": 20.0,\n      \"quantity\": 1\n    }\n  ],\n  \"paymentMethod\": \"DEBIT\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/checkout",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "checkout"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": []
+}
+

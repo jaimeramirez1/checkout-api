@@ -1,0 +1,57 @@
+# Gradle
+.gradle/
+build/
+
+# Eclipse
+.metadata/
+.classpath
+.project
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs and temp files
+*.log
+tmp/
+out/
+
+# Compiled class files
+*.class
+
+# Packages
+*.jar
+*.war
+*.ear
+
+# Distribution archives
+*.zip
+*.tar.gz
+
+# Environment variables and secrets
+.env
+*.key
+*.keystore
+
+# Postman exports (optional - currently we commit Postman files)
+# postman/*.postman_environment.json
+
+# OS generated files
+Thumbs.db
+
+# Misc
+coverage/
+
+# IntelliJ caches
+.idea/
+*.iml
+
+# keep gradle wrapper jar tracked; do not ignore gradle/wrapper/gradle-wrapper.jar
+
